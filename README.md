@@ -1,8 +1,8 @@
 #extraUniFi
 
-This is a tool for customizing and controlling Ubiquiti UniFi devices directly from your Android device via SSH.
+This is a tool for customizing and controlling UniFi devices directly from your Android device via SSH.
 
-The application provides additional customization options that are not normally available in the official UniFi Network application.
+The application provides additional customization options that are not available or hidden in the official UniFi Network application.
 
 ## Features
 
